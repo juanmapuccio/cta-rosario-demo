@@ -1,0 +1,2 @@
+﻿src/app/admin/noticias/actions.ts(3,10): error TS2614: Module '"@/lib/prisma"' has no exported member 'prisma'. Did you mean to use 'import prisma from "@/lib/prisma"' instead?
+src/app/admin/noticias/page.tsx(54,31): error TS7006: Parameter 'nota' implicitly has an 'any' type.

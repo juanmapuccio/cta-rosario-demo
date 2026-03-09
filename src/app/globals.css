@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cta-rojo: #2353A7; /* Azul Institucional (antes rojo) */
+  --color-cta-rojo-hover: #3FB6FF; /* Celeste/Cyan Brillante (antes rojo hover) */
+  --color-cta-rojo-suave: #EDF3FA; /* Celeste muy suave para fondos (antes rojo suave) */
+
+  --color-background: #FFFFFF;
+  --color-foreground: #222222;
+
+  --color-cta-bg-alt: #F7F7F7;
+  --color-cta-navbar: #1C1C1C;
+  --color-cta-footer: #111111;
+  --color-cta-card: #FFFFFF;
+  --color-cta-card-hover: #F9F9F9;
+
+  --color-cta-texto: #222222;
+  --color-cta-texto-medio: #444444;
+  --color-cta-texto-suave: #777777;
+  --color-cta-texto-nav: #FFFFFF;
+  --color-cta-texto-footer: #CCCCCC;
+
+  --color-cta-borde: #E8E8E8;
+  --color-cta-borde-fuerte: #CCCCCC;
+
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-source-sans), sans-serif;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes marquee-infinite {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } 
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+  will-change: transform;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-infinite {
+  animation: marquee-infinite 45s linear infinite;
+  will-change: transform;
+}
